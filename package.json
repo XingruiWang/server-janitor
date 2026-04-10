@@ -1,0 +1,33 @@
+{
+  "name": "server-janitor",
+  "version": "1.0.0",
+  "description": "Claude-powered server junk file scanner and cleanup agent",
+  "type": "module",
+  "bin": {
+    "server-janitor": "server/index.js"
+  },
+  "scripts": {
+    "dev": "concurrently \"PORT=3001 nodemon server/index.js\" \"vite\"",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "preview": "vite preview"
+  },
+  "keywords": ["claude", "anthropic", "server", "cleanup", "junk", "ai", "agent"],
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "dotenv": "^16.4.0",
+    "express": "^4.19.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.0",
+    "concurrently": "^8.2.0",
+    "nodemon": "^3.1.0",
+    "vite": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
